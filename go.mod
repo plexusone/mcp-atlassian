@@ -3,7 +3,7 @@ module github.com/plexusone/mcp-atlassian
 go 1.26.0
 
 require (
-	github.com/andygrunwald/go-jira v1.17.0
+	github.com/andygrunwald/go-jira v1.17.3
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	github.com/plexusone/omniskill v0.12.1
 	github.com/plexusone/omnitoken v0.1.0
